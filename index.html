@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Marriage Biodata Maker</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div>
+        <h1>Marriage Biodata Maker</h1>
+        <p>Create, edit, and preview biodata templates quickly.</p>
+      </div>
+      <button id="resetForm" class="secondary-btn">Reset form</button>
+    </header>
+
+    <main class="layout">
+      <aside class="dashboard card">
+        <h2>Home Dashboard</h2>
+        <div class="stats-grid">
+          <article>
+            <h3 id="fieldCount">0</h3>
+            <p>Form Fields</p>
+          </article>
+          <article>
+            <h3 id="customCount">0</h3>
+            <p>Custom Fields</p>
+          </article>
+          <article>
+            <h3 id="completionStatus">0%</h3>
+            <p>Form Completion</p>
+          </article>
+        </div>
+
+        <section class="templates">
+          <h3>Template View</h3>
+          <div class="template-list" id="templateList"></div>
+        </section>
+      </aside>
+
+      <section class="editor card">
+        <h2>Edit Biodata Form</h2>
+        <form id="biodataForm" class="form-grid"></form>
+
+        <section class="custom-field-box">
+          <h3>Add New Field</h3>
+          <div class="custom-field-controls">
+            <input id="customLabel" type="text" placeholder="Field label (e.g. Hobbies)" />
+            <select id="customType">
+              <option value="text">Text</option>
+              <option value="textarea">Paragraph</option>
+              <option value="number">Number</option>
+              <option value="date">Date</option>
+            </select>
+            <button id="addFieldBtn" type="button">Add Field</button>
+          </div>
+        </section>
+      </section>
+
+      <section class="preview card">
+        <h2>Template Preview</h2>
+        <article id="templatePreview" class="preview-paper"></article>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

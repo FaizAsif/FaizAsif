@@ -1,10 +1,16 @@
-- 👋 Hi, I’m @FaizAsif
-- 👀 I’m interested in AI
-- 🌱 I’m currently learning Android & Web Dev, AI, GameDesigning.
-- 💞️ I’m looking to collaborate on Android and Web Dev related Stuff.
-- 📫 How to reach me mohadfaiz8@gmail.com
+# Marriage Biodata Maker
 
-<!---
-FaizAsif/FaizAsif is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+A lightweight front-end app for creating a marriage biodata profile.
+
+## Features
+- Home dashboard with key form stats (field count, custom field count, completion %)
+- Template view section with sample template styles
+- Editable biodata form for common profile details
+- Add new custom fields dynamically to extend the form
+- Live template preview as fields are updated
+
+## Run locally
+```bash
+python3 -m http.server 8000
+```
+Then open `http://localhost:8000`.
